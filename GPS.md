@@ -1,5 +1,6 @@
 # How to get GPS location
 
+```javascript
 this.addLocation = function(event) {
   event.preventDefault();
   navigator.geolocation.getCurrentPosition(
@@ -11,3 +12,4 @@ this.addLocation = function(event) {
       });
   return false;
 };
+```
